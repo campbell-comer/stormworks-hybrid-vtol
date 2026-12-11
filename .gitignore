@@ -1,0 +1,10 @@
+# telemetry recordings
+data/
+*.csv
+
+# Python
+__pycache__/
+
+# OS noise
+.DS_Store
+Thumbs.db
